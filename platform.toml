@@ -2,7 +2,7 @@
 name = "seckit-fixture-2"
 type = "library"
 language = "python"
-runtime = "python3.13"
+runtime = "seckit-absent-runtime-987b2dda10"
 ci = "github"
 
 [source_host]
