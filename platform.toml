@@ -1,0 +1,14 @@
+[project]
+name = "seckit-fixture-2"
+type = "library"
+language = "python"
+runtime = "python3.13"
+ci = "github"
+
+[source_host]
+kind = "github"
+repo = "actionplatform/seckit-fixture-2"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
